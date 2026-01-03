@@ -1,0 +1,7 @@
+print("Welcome to PotterStuff!")
+print("Your one-stop shop for all Harry potter stuff!")
+print("explore our wide range of products and magical merchandise.")
+print("From bookmarks to wands, we have everything a true fan could wish for.")
+print("Join us on this magical journey and let the adventure begin!")
+print("Happy shopping, and may the magic be with you!")
+print("Visit us at www.potterstuff.com")
